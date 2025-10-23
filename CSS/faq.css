@@ -1,0 +1,139 @@
+
+:root {
+  --color-primary: #ddfe71;
+  --color-secundary: #e8ff9d;
+  --color-light: #d9d9d9;
+  --color-dark: #000000;
+
+  --font-primary: "Bebas Neue", sans-serif;
+  --font-secundary: font-family: "Inter", sans-serif;
+}
+
+
+/* Estilos Globais */
+@media screen and (max-width: 480px){
+
+/* Container Principal */
+.faq-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 800px;
+    font-family: var(--font-secundary);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    font-family: var(--font-secundary);
+    margin-top: 100px;
+}
+
+.faq-container .title-mobile{
+    color: var(--color-primary);
+    font-weight: 700;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    
+    
+    
+}
+
+.paragrafo-mobile {
+    text-align: center;
+    color: var(--color-light);
+    margin-bottom: 30px;
+}
+
+/* Estilo do Item FAQ (Pergunta + Resposta) */
+.faq-item {
+    margin-bottom: 10px;
+    border-radius: 8px;
+    overflow: hidden; /* Garante que o toggle funcione bem */
+    transition: box-shadow 0.3s ease;
+    border: 2px solid var(--color-primary);
+}
+
+.faq-item:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Estilo da Pergunta (Botão) */
+.faq-question {
+    width: 100%;
+    background-color: var(--color-dark); /* Lilás de fundo */
+    color: white;
+    padding: 18px 25px;
+    text-align: left;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s ease, border-bottom-left-radius 0.3s, border-bottom-right-radius 0.3s;
+    font-family: var(--font-secundary);
+}
+
+.faq-question:hover {
+    background-color: var(--color-secundary);
+    color: #000000;
+}
+
+/* Ícone de Expansão (+ / -) */
+.icon {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1;
+    transition: transform 0.3s ease;
+}
+.icon:hover{
+    color: #000000;
+}
+
+
+
+/* Quando a FAQ está ativa (aberta) */
+.faq-question.active {
+    background-color: var(--color-primary); /* Rosa de destaque quando ativo */
+    color: var(--color-dark);
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.faq-question.active .icon {
+    transform: rotate(45deg); /* Gira o '+' para parecer um 'x' (ou um traço se for um ícone diferente) */
+    color: #000000;
+}
+
+
+/* Estilo da Resposta */
+.faq-answer {
+    padding: 0 25px;
+    max-height: 0; /* Começa fechado */
+    overflow: hidden;
+    transition: max-height 0.4s ease-out; /* Transição suave */
+    background-color: #FFFDFE;
+    color: var(--text-light);
+}
+
+/* Conteúdo da Resposta */
+.faq-answer p {
+    padding-top: 15px;
+    padding-bottom: 5px;
+}
+
+.faq-answer ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+.faq-answer li {
+    margin-bottom: 8px;
+}
+
+}

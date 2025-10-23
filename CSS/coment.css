@@ -1,0 +1,73 @@
+@media screen and (max-width: 480px) {
+
+
+    #coment{
+        position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 100px;
+}
+
+#coment .title-mobile{
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+/* Container: Define o fluxo como coluna */
+.container-coment {
+    
+  display: flex;
+  flex-direction: column; /* Garante que os comentários fiquem um abaixo do outro */
+  width: 100%; /* Ocupa a largura total para que o alinhamento funcione */
+  gap: 20px;
+}
+
+/* Estilo Básico dos Comentários (opcional, para visualização) */
+.coment-1, .coment-2 {
+  max-width: 80%; /* Para que os comentários não ocupem 100% e o alinhamento seja visível */
+  padding: 5px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+/* Estilo do Comentário 1 (Alinhado à Esquerda) */
+.coment-1 {
+  border-radius: 8px;
+border: 2px solid var(--Green-500, #DDFE71);
+  align-self: flex-start; /* Garante que ele fique colado na esquerda */
+}
+
+/* Estilo do Comentário 2 (Alinhado à Direita) */
+.coment-2 {
+  border-radius: 8px;
+border: 2px solid var(--Green-500, #DDFE71);
+  /* A chave é o margin-left: auto. Ele empurra o elemento para a extrema direita. */
+  margin-left: auto; 
+  
+  /* Opcional: Garante que ele não seja empurrado para a esquerda por engano */
+  align-self: flex-end; 
+}
+
+.coment-1 img{
+    top:120px;
+    right: 100px;
+    width: 10%;
+    
+
+}
+
+.coment-2 img{
+    top:260px;
+    width: 10%;
+
+}
+
+
+
+
+
+}

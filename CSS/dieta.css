@@ -1,0 +1,35 @@
+#dieta{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    
+}
+
+.paragrafo-mobile{
+    display: flex;
+flex-direction: column;
+justify-content: center;
+    text-align: center;
+    width: 100%;
+    margin: 10px 0 10px 0;
+}
+
+.bloco{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+   padding: 10px;
+flex: 1 0 0;
+border-radius: 8px;
+border: 1px solid var(--Green-500, #DDFE71);
+
+
+}
+
+.bloco .paragrafo-mobile{
+    text-align: start;
+}

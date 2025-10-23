@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('main.css');
+@import url('objetivo.css');
+@import url('dieta.css');
+@import url('metodo.css');
+@import url('coment.css');
+@import url('cta.css');
+@import url('sobre-mim.css');
+@import url('styles.css');
+@import url('testmonials.css');
+@import url('faq.css');
+@import url('footer.css');
+
+:root {
+  --color-primary: #ddfe71;
+  --color-secundary: #e8ff9d;
+  --color-light: #d9d9d9;
+  --color-dark: #000000;
+
+  --font-primary: "Bebas Neue", sans-serif;
+  --font-secundary: "Roboto", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Fundamental: garante que padding e border não aumentem a largura total */
+}
+
+/* Remove estilos padrão em elementos de lista e links */
+ul, ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+ 
+  background-color: var(--color-dark);
+  padding: 10px;
+
+  
+}
+
+
+
+
+
+@media screen and (max-width: 480px) {
+
+    
+    
+    .title-mobile{
+    width: 315px;
+    color: #FFF;
+text-align: center;
+/* Mobile/H2 */
+font-family: Inter;
+font-size: 28px;
+font-style: normal;
+font-weight: 700;
+line-height: 120%; /* 33.6px */
+}
+
+.paragrafo-mobile{
+color: #FFF;
+
+/* Mobile/Body 1 */
+font-family: Inter;
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: 140%; /* 22.4px */
+}
+
+span{
+    color: var(--color-primary);
+
+/* Mobile/H2 */
+font-family: Inter;
+font-size: 28px;
+font-style: normal;
+font-weight: 700;
+line-height: 120%;
+}
+
+.mobile-h1{
+   color: var(--Green-500, #DDFE71);
+text-align: center;
+
+/* Mobile/H1 */
+font-family: "Bebas Neue";
+font-size: 32px;
+font-style: normal;
+font-weight: 400;
+line-height: 120%; /* 38.4px */ 
+}
+
+.mobile-h2{
+  color: #FFF;
+
+/* Desktop/Body 1 Bold */
+font-family: Inter;
+font-size: 18px;
+font-style: normal;
+font-weight: 700;
+line-height: 140%; /* 25.2px */
+}
+
+.mobile-h3{
+/* Mobile/H3 */
+font-family: Inter;
+font-size: 24px;
+font-style: normal;
+font-weight: 700;
+line-height: 120%; /* 28.8px */
+color: #DDFE71;
+padding: 0;
+
+}
+
+.button-mobile{
+    display: flex;
+    width: 100%;
+
+padding: 20px 24px;
+justify-content: center;
+align-items: center;
+gap: 8px;
+border-radius: 32px;
+background: var(--color-primary);
+color: var(--color-dark);
+text-align: center;
+/* Button/Small */
+font-family: Inter;
+font-size: 20px;
+font-style: normal;
+font-weight: 600;
+line-height: 24px; /* 150% */
+text-transform: uppercase ;
+cursor: pointer;
+  
+  /* --- A CHAVE DA SUAVIZAÇÃO --- */
+  /* Define que a mudança na propriedade 'transform' deve demorar 0.3 segundos (300ms) */
+  transition: transform 0.3s ease-in-out;
+}
+
+.button-mobile:hover{
+  /* Aumenta o tamanho do botão em 10% (1.1) */
+  transform: scale(1.1); 
+  
+  /* Opcional: Adicionar uma sombra ou mudar a cor para reforçar o feedback */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+ 
+    
+}

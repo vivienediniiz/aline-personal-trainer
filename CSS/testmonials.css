@@ -1,0 +1,81 @@
+@media screen and (max-width: 480px) {
+  #testimonials {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 60px;
+  }
+
+  #testimonials .title-mobile{
+    text-align: start;
+    color: var(--color-primary);
+  }
+
+  #testimonials .paragrafo-mobile{
+    color: #FFF;
+
+/* Desktop/Body 1 */
+font-family: Inter;
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: 140%; /* 25.2px */
+text-align: start;
+  }
+
+
+  /* 1. Contêiner de Visualização (Máscara) */
+  .carrossel-container {
+    width: 60vw; /* Largura visível do carrossel */
+    max-width: 600px;
+    overflow: hidden; /* ESSENCIAL: Esconde o conteúdo que está fora da área visível */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+  }
+
+  /* 2. Contêiner dos Slides (Elemento Animado) */
+  .carrossel-slides {
+    display: flex;
+    /* Calcula a largura para 10 slides (5 originais + 5 cópias)
+       Se você quiser mostrar 2 imagens por vez, a largura do .slide deve ser 50%
+       Neste exemplo, vamos rolar 1 slide por vez.
+       Largura total: (Número total de slides) * (Largura de cada slide) */
+    width: calc(
+      10 * 100%
+    ); /* 10 slides, cada um com 100% da largura do .carrossel-container */
+    animation: rolarCarrossel 30s linear infinite; /* Animação: 30s, velocidade constante, infinito */
+    /* Pausa a animação ao passar o mouse */
+    animation-play-state: running;
+    gap: 20px;
+  }
+
+  .carrossel-container:hover .carrossel-slides {
+    animation-play-state: paused;
+  }
+
+  /* 3. Estilo de Cada Slide/Imagem */
+  .slide {
+    /* Cada slide ocupa 1/10 da largura total do contêiner 'carrossel-slides' */
+    width: 10%;
+    height: auto;
+    object-fit: cover; /* Garante que a imagem cubra o espaço sem distorção */
+  }
+
+  /* 4. A Regra de Animação */
+  @keyframes rolarCarrossel {
+    0% {
+      transform: translateX(0); /* Começa no slide 1 */
+    }
+    100% {
+      /* Move para a esquerda o equivalente à largura dos 5 slides originais */
+      transform: translateX(-50%);
+    }
+  }
+
+  /* Opcional: Para mobile, garantir que caiba bem */
+  @media (max-width: 768px) {
+    .carrossel-container {
+      width: 95vw;
+    }
+  }
+}

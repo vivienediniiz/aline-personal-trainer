@@ -1,0 +1,27 @@
+@import url('styles.css');
+
+
+@media screen and (max-width: 480px){
+#objetivo{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 300px;
+    
+  }
+
+
+
+#objetivo .paragrafo-mobile{
+    text-align: start;
+}
+
+#objetivo img{
+    width: 100%;
+}
+
+
+
+}

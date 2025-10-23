@@ -1,0 +1,61 @@
+@media screen and (max-width: 480px){
+#metodo{
+     margin-top: 100px;
+}
+#metodo .title-mobile{
+    color: #FFF;
+text-align: center;
+
+/* Mobile/H3 */
+font-family: Inter;
+font-size: 24px;
+font-style: normal;
+font-weight: 700;
+line-height: 120%; /* 28.8px */
+margin-top: 25px;
+margin-bottom: 25px;
+}
+
+.passo-1, .passo-2, .passo-3, .passo-4 {
+    color:#FFF;
+}
+
+.mobile-body{
+    color: #DDFE71;
+
+/* Mobile/Body 1 Bold */
+font-family: Inter;
+font-size: 16px;
+font-style: normal;
+font-weight: 700;
+line-height: 140%; /* 22.4px */
+text-transform: uppercase;
+
+}
+
+#metodo .paragrafo-mobile{
+    text-align: start;
+    color: #FFF;
+
+/* Mobile/Body 1 */
+font-family: Inter;
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 140%; /* 22.4px */
+}
+
+.img-metodo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 40px 0 40px 0;
+    
+
+
+}
+
+.img-metodo img{
+    width: 90%;
+}
+}
